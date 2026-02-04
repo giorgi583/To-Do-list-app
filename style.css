@@ -1,0 +1,106 @@
+.to-do-list {
+    background-color: white;
+    margin: 100px auto 20px auto;
+    max-width: 540px;
+    border-radius: 10px;
+    padding: 40px 30px 70px 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.to-do-list h2 {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+    color: #403294;
+}
+.to-do-list h2 img {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+}
+.input-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 25px;
+    border-radius: 30px;
+    justify-content: space-between;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    background-color: rgb(228, 228, 228);
+    padding-left: 10px;
+}
+#task-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 10px 15px;
+    font-size: 16px;
+    border-radius: 30px;
+    background: transparent;
+    color: #403294;
+    font-size: .9rem;
+}
+#add-task-btn {
+    padding: 16px 40px;
+    border: none;
+    border-radius: 30px;
+    background-color: #403294;
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+#add-task-btn:hover {
+    background-color: #2e2166;
+}
+ul li {
+    font-size: 1.1rem;
+    padding: 12px 50px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+border: 1px solid #e0e0e0;
+border-radius: 5px;
+margin-bottom: 15px;
+overflow-x: hidden;
+}
+ul li::before {
+    content: '';
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 3px solid #bcbcbc;
+    border-radius: 50%;
+}
+ul li.checked {
+    text-decoration: line-through;
+    color: #726c79;
+    
+}
+ul li.checked::before {
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"><path fill="%23403294" d="M9 16.17L4.83 12l-1.41 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>');
+    background-size: cover;
+    background-position: center;
+    background-color: #b6aded;
+}
+ul li span {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    border-radius: 50%;
+    padding: 5px 15px;
+    color: #403294;
+    font-size: 22px;
+    text-align: center;
+    transition: .3s ease;
+}
+ul li span:hover {
+    background-color: #f2f2f2;
+}
